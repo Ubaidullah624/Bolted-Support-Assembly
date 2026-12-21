@@ -1,0 +1,10 @@
+NONLINEAR FEA OF A PRELOADED BOLTED STEEL SUPPORT
+
+1. Open Reports/Bolted_Support_Technical_Report.pdf.
+2. Open README.md for the portfolio overview and key findings.
+3. Results contains the original ANSYS exports for every included study.
+4. CAD contains the original STEP; Scripts contains the sequential Mechanical stages.
+5. REPRODUCE.md explains the exact modeling sequence and known contact-name check.
+
+The native ANSYS Workbench .wbpz archive is not included in this package.
+This is the GitHub-ready portfolio version, not a certified engineering design.

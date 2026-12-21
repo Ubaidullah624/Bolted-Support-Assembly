@@ -1,0 +1,3 @@
+Solver status: Done
+Nodes: 21094
+Elements: 9424
